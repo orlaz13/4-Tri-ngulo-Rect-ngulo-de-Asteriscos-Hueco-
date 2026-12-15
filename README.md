@@ -1,0 +1,1 @@
+# 4-Tri-ngulo-Rect-ngulo-de-Asteriscos-Hueco-
